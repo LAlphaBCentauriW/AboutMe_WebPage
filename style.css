@@ -1,0 +1,48 @@
+/* Starter styles. Change values, save, and refresh the browser to see what each one does. */
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  max-width: 60rem;      /* try 30rem or 60rem */
+  margin: 0 auto;
+  padding: 1.5rem;
+  color: #f3f3f3;
+  background-color: rgb(30, 32, 32);
+}
+
+header {
+  margin-bottom: 2rem;
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+nav{
+  display: flex;
+  gap: rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+/* TODO: pick your own colours. Try changing the link colour: */
+a {
+  color: #49089e;
+}
+
+/* TODO: make the site work on phones. Add a rule inside this block
+   (for example, smaller padding on body) and shrink your browser window to test. */
+@media (max-width: 600px) {
+  body{
+    padding: 1rem;
+  }
+
+  nav{
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+
+}
