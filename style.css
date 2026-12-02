@@ -20,20 +20,24 @@ nav a {
 
 nav{
   display: flex;
-  gap: rem;
+  gap: 1rem;
 }
 
 section {
   margin-bottom: 2rem;
 }
 
-/* TODO: pick your own colours. Try changing the link colour: */
+
 a {
-  color: #49089e;
+  color: #b78dee;
 }
 
-/* TODO: make the site work on phones. Add a rule inside this block
-   (for example, smaller padding on body) and shrink your browser window to test. */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
 @media (max-width: 600px) {
   body{
     padding: 1rem;
